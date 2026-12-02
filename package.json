@@ -1,0 +1,15 @@
+{
+  "name": "echo-game",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An arcade game where your own path comes back as a ghost.",
+  "scripts": {
+    "test": "node -e \"console.log(require('./game/rules.js').selfCheck())\"",
+    "dev": "tauri dev",
+    "desktop": "tauri build",
+    "android": "tauri android build --apk --target aarch64 --target armv7"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.0"
+  }
+}
